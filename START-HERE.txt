@@ -1,0 +1,20 @@
+ATS ACADEMY — START HERE
+
+WEBSITE PREVIEW:
+1. ZIP file Extract All गर्नुहोस्।
+2. index.html मा double-click गर्नुहोस्।
+3. Chrome वा Edge मा website खुल्छ। कुनै npm वा coding setup चाहिँदैन।
+
+GITHUB मा LIVE गर्ने:
+1. github.com मा login गर्नुहोस्।
+2. New repository → ats-accounting-training → Public → Create repository.
+3. Add file → Upload files खोल्नुहोस्।
+4. Extract गरेको folder का index.html, README.md र START-HERE.txt upload गर्नुहोस्। ZIP upload नगर्नुहोस्।
+5. Commit changes गर्नुहोस्।
+6. Settings → Pages → Deploy from a branch छान्नुहोस्।
+7. Branch: main, Folder: /(root) → Save.
+8. Publish भएपछि URL यस्तो हुन्छ:
+   https://YOUR-GITHUB-USERNAME.github.io/ats-accounting-training/
+
+NOTE:
+अहिलेको version demo हो। Data यही browser/device मा मात्र save हुन्छ। Real student login र cloud database जोड्न अर्को development चरण चाहिन्छ।
